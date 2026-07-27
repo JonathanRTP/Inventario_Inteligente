@@ -18,7 +18,7 @@ Sistema profesional de gestión de inventario que monitorea stock, genera alerta
 ## 🚀 Cómo ejecutar
 
 ```bash
-python Proyecto1_inventario.py
+python proyecto_inventario.py
 ```
 
 Genera automáticamente:
